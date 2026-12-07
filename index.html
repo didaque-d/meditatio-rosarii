@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Meditatio Rosarii</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
     <header>
         <img src="img/logo/logo.svg" alt="">
@@ -42,19 +44,37 @@
                 <div id="progresso"></div>
             </div>
             <nav>
-                <a onclick="voltar()" href="#"><img src="img/icons/arrow-left.svg" alt=""></a>
-                <a onclick="reiniciar()" href="#"><img src="img/icons/arrow-counterclockwise.svg" alt=""></a>
-                <a onclick="avancar()" href="#"><img src="img/icons/arrow-right.svg" alt=""></a>
+                <a id="voltar" onclick="voltar()" href="#"><img src="img/icons/arrow-left.svg" alt=""></a>
+                <a id="reiniciar" onclick="reiniciar()" href="#"><img src="img/icons/arrow-counterclockwise.svg" alt=""></a>
+                <a id="avancar" onclick="avancar()" href="#"><img src="img/icons/arrow-right.svg" alt=""></a>
             </nav>
         </section>
-        <section id="tela-b"></section>
-        <section id="tela-c"></section>
+        <section id="tela-b">
+            <div class="form">
+                <h2>Intenções</h2>
+                <div class="alinhar">
+                    <label>Adicionar:</label>
+                    <input id="txt" type="text" placeholder="Senhor, ajudai-me a...">
+                </div>
+                <button onclick="guardar()" id="btnSalvar">Salvar</button>
+            </div>
+            <div class="intencao">
+                <ol>
+                    <li>Conquistar a primeira intenção</li>
+                    <li>Viver a segunda intenção</li>
+                    <li>Ter mais terceira intenção</li>
+                </ol>
+            </div>
+        </section>
+        <section id="tela-c">teste</section>
     </main>
     <nav id="tela">
-        <a href="#"><img src="img/icons/house.svg" alt=""></a>
-        <a href="#"><img src="img/icons/list-task.svg" alt=""></a>
-        <a href="#"><img src="img/icons/info-circle.svg" alt=""></a>
+        <a data-id="a" href="#"><img src="img/icons/house.svg" alt=""></a>
+        <a data-id="b" href="#"><img src="img/icons/list-task.svg" alt=""></a>
+        <a data-id="c" href="#"><img src="img/icons/info-circle.svg" alt=""></a>
     </nav>
     <script src="js/misterios.js"></script>
+    <script src="js/tela.js"></script>
 </body>
+
 </html>
