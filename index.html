@@ -45,7 +45,8 @@
             </div>
             <nav>
                 <a id="voltar" onclick="voltar()" href="#"><img src="img/icons/arrow-left.svg" alt=""></a>
-                <a id="reiniciar" onclick="reiniciar()" href="#"><img src="img/icons/arrow-counterclockwise.svg" alt=""></a>
+                <a id="reiniciar" onclick="reiniciar()" href="#"><img src="img/icons/arrow-counterclockwise.svg"
+                        alt=""></a>
                 <a id="avancar" onclick="avancar()" href="#"><img src="img/icons/arrow-right.svg" alt=""></a>
             </nav>
         </section>
@@ -53,20 +54,33 @@
             <div class="form">
                 <h2>Intenções</h2>
                 <div class="alinhar">
-                    <label>Adicionar:</label>
-                    <input id="txt" type="text" placeholder="Senhor, ajudai-me a...">
-                </div>
-                <button onclick="guardar()" id="btnSalvar">Salvar</button>
+                <label>Adicionar:</label>
+                <input id="txt" type="text" placeholder="Senhor, ajudai-me a...">
             </div>
-            <div class="intencao">
-                <ol>
-                    <li>Conquistar a primeira intenção</li>
-                    <li>Viver a segunda intenção</li>
-                    <li>Ter mais terceira intenção</li>
-                </ol>
+        <button onclick="guardar()" id="btnSalvar">Salvar</button>
+    </div>
+    <div class="intencao">
+        <ol id="lista-intencoes">Reze, espere e não se preocupe!<br>- Padre Pio</ol>
+    </div>
+</section>
+        <section id="tela-c">
+            <h1>Sobre</h1>
+            <p>Este aplicativo foi idealizado por um católico apostólico romano que ama profundamente a Igreja de Cristo
+                e
+                deseja propagar a devoção ao Santo Rosário. O projeto nasceu no meu tempo livre, fruto de uma inspiração
+                que
+                tive enquanto rezava. Desejo que esta pequena contribuição motive as pessoas a dedicarem um momento do
+                seu
+                dia a essa simples, mas poderosa, devoção.<br>
+            <div class="oracoes">
+                Sagrado Coração de Jesus, eu confio e espero em vós.<br>
+                Ó Maria, concebida sem pecado, rogai por nós que recorremos a vós.<br>
+                Santo Anjo do Senhor, meu zeloso guardador, se a ti me confiou a piedade divina, sempre me reja, me
+                guarde,
+                me governe e me ilumine. Amém!
             </div>
+            </p>
         </section>
-        <section id="tela-c">teste</section>
     </main>
     <nav id="tela">
         <a data-id="a" href="#"><img src="img/icons/house.svg" alt=""></a>
@@ -75,6 +89,7 @@
     </nav>
     <script src="js/misterios.js"></script>
     <script src="js/tela.js"></script>
+    <script src="js/guardar.js"></script>
 </body>
 
 </html>

@@ -144,8 +144,7 @@ main nav a {
     filter: invert(100);
 }
 #tela-b{
-    
-    
+        padding: 10px;
 }
 .form h2{
     text-align: center;
@@ -184,21 +183,35 @@ main nav a {
 }
 .intencao{
     border: 1px solid #686868;
-    padding: 10px;
     border-radius: 10px;
     margin-top: 20px;
     margin-top: 30px;
+    padding: 10px;
 }
+
 .intencao li{
     color: #686868;
     list-style: none;
     margin-bottom: 5px;
+    padding: 2px;
+    border-bottom: 1px solid #686868;
 }
 #tela-b,
 #tela-c {
     display: none;
 }
-
+#tela-c p{
+    text-align: justify;
+    margin: 5px;
+}
+.oracoes{
+    background-color: rgb(230, 230, 230);
+    margin: 5px;
+    border-radius: 10px;
+    padding: 5px;
+    font-weight: 700;
+    color: var(--cor-de-destaque);
+}
 
 @media screen and (min-width: 1080px) {
     main {
