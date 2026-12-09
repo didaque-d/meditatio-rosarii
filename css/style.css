@@ -42,9 +42,8 @@ main {
     align-items: center;
     flex-direction: column;
     height: auto;
-    min-height: auto;
     background-color: var(--cor-principal);
-    margin-top: 8%;
+    margin-top: 5%;
     margin-left: 5%;
     margin-right: 5%;
     padding: 5px;
@@ -54,6 +53,8 @@ main {
 section {
     text-align: center;
     overflow: hidden;
+    min-height: 30dvh;
+    
 }
 
 section h1 {
@@ -118,7 +119,7 @@ main nav a {
 
 #tela {
     position: absolute;
-    margin: 20px;
+    margin: 10px;
     display: flex;
     justify-content: space-around;
     align-items: center;
@@ -222,13 +223,18 @@ main nav a {
         justify-content: center;
         align-items: center;
         flex-direction: column;
-        min-height: 75%;
+        min-height: 70%;
         background-color: var(--cor-principal);
         margin-top: 1%;
         margin-left: 30%;
         margin-right: 30%;
         padding: 10px;
         border-radius: 10px;
+    }
+
+    #tela{
+        bottom: 0px;
+        margin: 10px;
     }
 
     section {
@@ -240,7 +246,7 @@ main nav a {
     }
 
     figure {
-        max-width: 60%;
+        max-width: 55%;
     }
 
     #barra {
