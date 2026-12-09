@@ -196,6 +196,9 @@ main nav a {
     padding: 2px;
     border-bottom: 1px solid #686868;
 }
+.intencao button{    
+    border: none;
+}
 #tela-b,
 #tela-c {
     display: none;
