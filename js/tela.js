@@ -19,21 +19,21 @@ navTela.addEventListener('click', (event) => {
     switch (id) {
         case 'a':
             // lógica para a tela A (house)
-            document.getElementById("tela-a").style.display = "block";
+            document.getElementById("tela-a").style.display = "flex";
             document.getElementById("tela-b").style.display = "none";
             document.getElementById("tela-c").style.display = "none";
             break;
         case 'b':
             // lógica para a tela B (list-task)
             document.getElementById("tela-a").style.display = "none";
-            document.getElementById("tela-b").style.display = "block";
+            document.getElementById("tela-b").style.display = "flex";
             document.getElementById("tela-c").style.display = "none";
             break;
         case 'c':
             // lógica para a tela C (info-circle)
             document.getElementById("tela-a").style.display = "none";
             document.getElementById("tela-b").style.display = "none";
-            document.getElementById("tela-c").style.display = "block";
+            document.getElementById("tela-c").style.display = "flex";
             break;
     }
 });

@@ -45,6 +45,7 @@ main {
     align-items: center;
     flex-direction: column;
     min-height: 70svh;
+    max-height: 70svh;
     background-color: var(--cor-principal);
     padding: 10px;
     border-radius: 10px;
@@ -158,6 +159,15 @@ main nav a {
     padding: 10px;
 }
 
+#tela-b .form,
+#tela-b .intencao {
+    height: 40%;
+}
+
+#tela-b .intencao {
+    overflow: scroll;
+}
+
 .form {
     text-align: right;
 }
@@ -203,6 +213,24 @@ main nav a {
     border-radius: 10px;
     margin-top: 30px;
     padding: 10px;
+
+    font-family: monospace;
+    font-size: 13.33px;
+    box-sizing: border-box;
+    min-height: 100px;
+    padding: 2px 4px;
+
+    /* Visual appearance */
+    background-color: #fff;
+    color: #000;
+    border: 1px solid #767676;
+
+    /* Behavior: Allow resizing, scrolling, and proper text wrapping */
+    resize: both;
+    overflow: auto;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    cursor: text;
 }
 
 .intencao li {
@@ -220,6 +248,18 @@ main nav a {
 #tela-b,
 #tela-c {
     display: none;
+    flex-direction: column;
+    justify-content: space-around;
+    flex: 1;
+    text-align: center;
+    padding: 10px 5px;
+    border-radius: 3pc;
+    text-decoration: none;
+
+}
+
+#tela-c {
+    justify-content: center;
 }
 
 #tela-c p {

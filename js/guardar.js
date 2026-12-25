@@ -21,6 +21,7 @@ function guardar() {
         return;
     }
 
+    
     const intencoesSalvas = JSON.parse(localStorage.getItem('minhasIntencoes')) || [];
     intencoesSalvas.push(texto);
     localStorage.setItem('minhasIntencoes', JSON.stringify(intencoesSalvas));
