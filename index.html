@@ -6,6 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Meditatio Rosarii</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#A92A25">
+
 </head>
 
 <body>
@@ -39,7 +42,7 @@
                 <img src="img/misterios/mist-18.png" alt="">
                 <img src="img/misterios/mist-19.png" alt="">
                 <img src="img/misterios/mist-20.png" alt="">
-                
+
             </figure>
             <div id="barra">
                 <div id="progresso"></div>
@@ -55,15 +58,15 @@
             <div class="form">
                 <h2>Intenções</h2>
                 <div class="alinhar">
-                <label>Adicionar:</label>
-                <input id="txt" type="text" placeholder="Senhor, ajudai-me a...">
+                    <label>Adicionar:</label>
+                    <input id="txt" type="text" placeholder="Senhor, ajudai-me a...">
+                </div>
+                <button onclick="guardar()" id="btnSalvar">Salvar</button>
             </div>
-        <button onclick="guardar()" id="btnSalvar">Salvar</button>
-    </div>
-    <div class="intencao">
-        <ol id="lista-intencoes">Reze, espere e não se preocupe!<br>- Padre Pio</ol>
-    </div>
-</section>
+            <div class="intencao">
+                <ol id="lista-intencoes">Reze, espere e não se preocupe!<br>- Padre Pio</ol>
+            </div>
+        </section>
         <section id="tela-c">
             <h1>Sobre</h1>
             <p>Este aplicativo foi idealizado por um católico apostólico romano que ama profundamente a Igreja de Cristo
@@ -91,6 +94,12 @@
     <script src="js/misterios.js"></script>
     <script src="js/tela.js"></script>
     <script src="js/guardar.js"></script>
+    <script>
+        if ("serviceWorker" in navigator) {
+            navigator.serviceWorker.register("sw.js");
+        }
+    </script>
+
 </body>
 
 </html>
