@@ -54,15 +54,16 @@ function reiniciar(){
     atualizarBarra();
 }
 function atualizarTela() {
-    let posicao = qtdCliques * 100;
-    
-    document.getElementById("misterio").textContent = misterios[qtdCliques];
-
-    // Move todas as imagens para a esquerda conforme o clique avança
+    if(qtdCliques < 20){
+        let posicao = qtdCliques * 100;
+        // Move todas as imagens para a esquerda conforme o clique avança
     const imagens = document.querySelectorAll("figure img");
     imagens.forEach((img) => {
         img.style.transform = `translateX(-${posicao}%)`;
     });
+    }
+    document.getElementById("misterio").textContent = misterios[qtdCliques];
+    
 }
 atualizarTela();
 verificarRange();
